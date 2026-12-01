@@ -21,7 +21,7 @@ The analysis combines three separate datasets (`23,111` total records across `19
 * Across all platforms, `drop off` is the dominant trip outcome, though cancellation rates (`rider cancel`) remain noticeably higher on iPhone and Web due to larger overall traffic.
 
 ### 2. Service Quality (Ratings Distribution)
-* **Drivers are much more generous with ratings than passengers:** drivers gave a 5-star rating in **85.1%** of trips (with only **1.9%** zero ratings), whereas passengers rated drivers 5 stars in **59.9%** of trips and gave 0 stars in **13.7%** of cases.
+* **Drivers are much more generous with ratings than passengers:** drivers gave a 5-star rating in **87.1%** of trips (with only **2.3%** zero ratings), whereas passengers rated drivers 5 stars in **58.8%** of trips and gave 0 stars in **14.3%** of cases.
 
 ### 3. Pickup Wait Time & Driver Punctuality
 * The overall **median wait time** from order creation to car arrival is **5 minutes**.
