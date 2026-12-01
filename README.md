@@ -29,8 +29,8 @@ The analysis combines three separate datasets (`23,111` total records across `19
 * **Root cause:** Further investigation showed this driver was delayed on **18.5%** of their pre-booked rides and ranked among the top 5 most active drivers overall (`1,075` total trips, `363` reserved), indicating a combination of high workload and scheduling overlap rather than isolated incidents.
 
 ### 4. Seasonality & User Activity (MAU)
-* **Weekly Demand:** Order volume fluctuates throughout the week, with **Wednesday** experiencing the lowest number of taxi requests.
-* **Monthly Trends & MAU:** Tracking Monthly Active Users (`MAU`) revealed clear seasonal shifts in platform engagement across the year, highlighting peak demand periods and summer slowdowns.
+* **Weekly Seasonality:** Demand peaks on Mondays and weekends, while **Wednesday** has the lowest volume of taxi orders.
+* **Monthly Trends & MAU:** Monthly Active Users (`MAU`) demonstrated consistent, steady growth throughout the entire year — increasing more than fivefold from **102** users in January to **569** users in December.
 
 ## 📂 Repository Structure
 * `peru_taxi_analysis.ipynb` — Jupyter Notebook containing full data preprocessing, exploratory analysis, visualizations, and metric calculations.
