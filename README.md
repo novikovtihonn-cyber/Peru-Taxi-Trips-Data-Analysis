@@ -1,7 +1,7 @@
 # Peru Taxi Trips: Exploratory Data Analysis & Product Metrics
 
 ## 📌 Project Overview
-This project explores operational and user behavior data from a ride-hailing service in Peru. The main objective is to merge fragmented trip records, evaluate service quality through user/driver ratings, identify causes of driver delays on scheduled rides, and analyze temporal demand patterns alongside Monthly Active Users (MAU).
+This project explores operational and user behavior data from a ride-hailing service in Peru. The main objective is to merge fragmented trip records, evaluate service quality through user/driver ratings, analyze pickup wait times and driver delays on scheduled rides, and analyze temporal demand patterns alongside Monthly Active Users (MAU).
 
 ## 📊 Dataset Description
 The analysis combines three separate datasets (`23,111` total records across `19` features):
@@ -26,7 +26,7 @@ The analysis combines three separate datasets (`23,111` total records across `19
 ### 3. Pickup Wait Time & Driver Punctuality
 * The overall **median wait time** from order creation to car arrival is **5 minutes**.
 * Analysis of pre-booked (`reserved`) rides revealed a specific driver (`driver_id: 406921adcca37705ef527b4246c0cfea`) with the highest number of late arrivals (**67 delays**).
-* **Root cause:** Further investigation showed this driver was delayed on **18.5%** of their pre-booked rides and ranked among the top 5 most active drivers overall (`1,075` total trips, `363` reserved), indicating a combination of high workload and scheduling overlap rather than isolated incidents.
+* **Context:** Further investigation showed this driver was delayed on **18.5%** of their pre-booked rides and ranked among the top 5 most active drivers overall (`1,075` total trips, `363` reserved), indicating a combination of high workload and scheduling overlap rather than isolated incidents.
 
 ### 4. Seasonality & User Activity (MAU)
 * **Weekly Seasonality:** Demand peaks on Mondays and weekends, while **Wednesday** has the lowest volume of taxi orders.
